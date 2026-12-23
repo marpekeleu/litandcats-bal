@@ -1,0 +1,9 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Новогодний бал • Литература и котики</title><link rel="icon" href="cat.png"><link rel="stylesheet" href="style.css?v=57">
+<body><div id="snow"></div>
+<header><button onclick="home()" class="logo"><img src="cat.png">Литература и котики</button><div class="tools">
+<button class="clear" onclick="document.getElementById('reset').showModal()">↺ Сброс</button>
+<button id="sound" aria-label="Включить музыку" onclick="music()"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="waves" d="M16 10l5 5m0-5-5 5"/></svg></button>
+<button id="full" aria-label="Во весь экран" onclick="document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button></div></header>
+<main id="stage"></main><div class="drape"></div><div class="drape right"></div>
+<dialog id="reset"><h2>Начать бал заново?</h2>Рассадка и ответы в обоих раундах будут сброшены.<p><button onclick="document.getElementById('reset').close()">Отмена</button> <button class="primary" onclick="restartBall()">Начать заново</button></p></dialog>
+<script src="data.js?v=57"></script><script src="stills.js?v=57"></script><script src="ball.js?v=57"></script><script src="rounds.js?v=57"></script></body></html>
